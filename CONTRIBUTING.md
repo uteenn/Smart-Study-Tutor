@@ -11,8 +11,8 @@ Phase 1 welcomes English documentation, prompt revisions, and synthetic examples
 ## Review before opening a pull request
 
 - Follow every changed link from its source file and check filename capitalization.
-- Rehearse the [tutor prompt](prompts/tutor.md) against the [workflow](docs/workflow.md). Check that hints lead to a fresh independent assessment.
-- Inspect the [tracker](examples/review-tracker.csv) as CSV. Verify column counts, unique attempt IDs, earlier retest references, outcomes, and due dates.
+- Rehearse the [tutor prompt](prompts/tutor.md) against the [workflow](docs/workflow.md). Check full-document coverage, source order, and exam evidence. Verify the pause before teaching and after each topic question. Try Thai with English terms. Check that hints lead to a fresh independent assessment.
+- Inspect the [tracker](examples/review-tracker.csv) as CSV. Verify column counts, unique attempt IDs, earlier retest references, outcomes, and due dates. Use `unknown` for an incorrect answer when the cause is unclear.
 - Review the staged diff for sensitive content and run `git diff --cached --check`. Preserve the [MIT License](LICENSE).
 
 In the pull request, summarize the change, list checks performed, and flag unresolved design decisions.

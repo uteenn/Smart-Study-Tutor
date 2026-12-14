@@ -8,11 +8,11 @@ Smart Study Tutor is an open-source project for AI-powered personalized learning
 
 | Feature | What the learner would do |
 | --- | --- |
-| Lesson Analysis | See how topics connect, which prerequisites come first, and where the exam puts emphasis. |
-| AI Tutor | Study one step at a time with short explanations built around key terms. |
-| Socratic Method | Explain reasoning, try hints, and apply a concept to a fresh question. |
+| Lesson Analysis | Preview the whole lesson in source order, including subtopics, connections, evidence for exam priorities, and a suggested study sequence. |
+| AI Tutor | Start the lesson on command. Get keyword-first bullet points explaining how and why in a preferred language, including Thai with English technical terms. |
+| Socratic Method | Answer one comprehension question at the end of each topic before moving on. Try hints and apply the concept independently. |
 | Progress Tracking | Complete a topic by studying it and demonstrating understanding independently. |
-| Exam Tracker | Inspect incorrect answers, classify mistakes, and compare results over time. |
+| Exam Tracker | Inspect incorrect answers, mark causes as unknown when evidence is insufficient, and compare results over time. |
 | Review & Retest | Revisit the cause of a mistake and try a different problem. |
 | Spaced Repetition | Return to topics at intervals that reflect recent performance. |
 | Quick Review | Cover the exam scope within a time budget, with extra attention to weak areas. |
